@@ -3,7 +3,7 @@ import { useTodoStore } from '../../store/todoStore'
 import { RemoveButton } from './removeButton'
 
 export function ShowTodoList() {
-    const { message, todoList } = useTodoStore();
+    const { todoList } = useTodoStore();
 
     return (
         <>
